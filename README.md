@@ -1,43 +1,21 @@
-# IT375 Track B: Insecure Baseline (SecureNotes)
+Name: Theodora Tsirimiagos
 
-SecureNotes is a small Python (Flask) notes app with regular users and an admin.
-**It is intentionally insecure.** It contains vulnerabilities from several categories we covered in Weeks 1 to 9.
-Your Track B job is to find them, fix them, and document what you found and fixed in your report.
+Chosen track (A or B): Track B
 
-> Run this only on your own computer. Do not deploy it, expose it to the internet, or put real data in it.
+What the application does: The application allows users to write, read, store private notes to each users account. Admin users can do the same, but with the ability to see user accounts registered for maintainance purposes.
 
-## Run it
+The exact commands to install and run it: Download app.py and open in Visual Studio Code. (Place the .py file into a new folder and open that folder while youre in VSC)
+Add a randomized FERNET_KEY and SECRET_KEY to a .env folder. 
+---------------------------------------------------------------
+SECRET_KEY= (add key here)
+FERNET_KEY= (add key here)
+----------------------------------------------------------------
+Run the app by pressing the play button, 'ctrl + left click' on the link to start up app, 'ctrl + C' to stop app,.
 
-1. Install Python 3.10 or newer.
-2. In this folder, run:
-   ```
-   pip install -r requirements.txt
-   python app.py
-   ```
-3. Open http://127.0.0.1:5000
+A made-up test account for each role:
 
-The database (`securenotes.db`) is created automatically on first run.
+Username: alice
+Password: password1
 
-## Test accounts (made up)
-
-| Username | Password   | Role  |
-|----------|------------|-------|
-| admin    | admin123   | admin |
-| alice    | password1  | user  |
-
-## What the app does
-
-- Register and log in
-- Add and view your own notes
-- Search note titles
-- Admin page listing all users
-
-## What you must keep in your final version
-
-Your hardened app still has to meet the Final Project minimum requirements: two user roles, a login flow with hashed and salted passwords, sensitive data protected at rest, at least two pages or endpoints that take user input, server-side input validation, and safe error handling.
-
-## What to hand in
-
-Follow the Final Project document (Modules > Final Week > Final Project). Put your fixed code in your own GitHub repository, and list every vulnerability you found, how you found it, and how you fixed it in your report. Run a SAST or DAST scan (Week 9) and include the results. Do not upload `securenotes.db` or any real secrets to GitHub.
-
-You are not given a list of the vulnerabilities. Finding them is part of the assignment.
+Username: admin
+Password: admin123
