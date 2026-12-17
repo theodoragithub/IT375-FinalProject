@@ -4,7 +4,7 @@ Chosen track (A or B): Track B
 
 What the application does: The application allows users to write, read, store private notes to each users account. Admin users can do the same, but with the ability to see user accounts registered for maintainance purposes.
 
-The exact commands to install and run it: Download app.py and open in Visual Studio Code. 
+The exact commands to install and run it: Download app.py and open in Visual Studio Code. (Place the .py file into a new folder and open that folder while youre in VSC)
 Add a randomized FERNET_KEY and SECRET_KEY to a .env folder. 
 ---------------------------------------------------------------
 SECRET_KEY= (add key here)
