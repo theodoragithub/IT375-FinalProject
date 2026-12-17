@@ -209,8 +209,8 @@ def note(note_id):
         return redirect("/login")
     r = get_db().execute("SELECT * FROM notes WHERE id = ? AND owner_id =?", (note_id, session["uid"])).fetchone()
     # removed f string
-    return page("<h2>escape(r['title'])</h2>"
-                "<p>escape(r['body'])</p>")
+    return page(f"<h2>{escape(r['title'])}</h2>"
+                f"<p>{escape(r['body'])}</p>")
 
 
 @app.route("/search")
