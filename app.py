@@ -208,7 +208,7 @@ def note(note_id):
     if "uid" not in session:
         return redirect("/login")
     r = get_db().execute("SELECT * FROM notes WHERE id = ? AND owner_id =?", (note_id, session["uid"])).fetchone()
-    # removed f string
+    # thought i had to remove f-string but actually a false positive, contains escape
     return page(f"<h2>{escape(r['title'])}</h2>"
                 f"<p>{escape(r['body'])}</p>")
 
