@@ -224,7 +224,7 @@ def search():
             
             #no f string and fixed touple for wildcarding purposes and f string in results
             "SELECT title FROM notes WHERE owner_id = ? AND title LIKE ?", (session["uid"],f"%{q}%", )).fetchall()
-        results = "".join("<li>r['title']</li>" for r in rows)
+        results = "".join(f"<li>{r['title']}</li>" for r in rows)
         if not rows:
             return page("Not Found or Does Not Exist")
         #accidental 2 results return codes
